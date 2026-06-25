@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pytest *)",
+      "Bash(\"c:\\users\\hod\\appdata\\roaming\\python\\python314\\scripts\\pytest.exe\" *)",
+      "Bash(python *)",
+      "Bash(pip install *)",
+      "Bash(git checkout *)",
+      "Bash(git add *)",
+      "Bash(git remote *)",
+      "Bash(git push *)"
+    ]
+  },
+  "$version": 4
+}

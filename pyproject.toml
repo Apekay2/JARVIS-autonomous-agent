@@ -1,0 +1,24 @@
+[project]
+name = "autonomous_ai_agent"
+version = "0.1.0"
+description = "Scaffold for an autonomous generative AI agent with NLU, voice, device control, and self‑improvement."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pydantic",
+    "pyautogui",
+    "openai",
+    "transformers",
+    "sentence-transformers",
+    "pydub",
+    "speechrecognition",
+    "gtts",
+    "uvicorn",
+    "fastapi",
+    "faiss-cpu",
+    "requests",
+]
+
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"

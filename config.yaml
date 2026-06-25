@@ -1,0 +1,15 @@
+# Sample configuration for the autonomous AI agent
+
+nlu:
+  model_name: "sshleifer/tiny-gpt2"
+
+vector_db:
+  store_type: "in_memory"
+
+voice:
+  tts_engine: "gtts"
+  stt_engine: "speechrecognition"
+
+device_control:
+  # Add device identifiers and credentials here
+  devices: []
